@@ -1,0 +1,105 @@
+/* =====================================================
+   酒店辅助订购系统 - 管理端全局样式
+   ===================================================== */
+
+:root {
+  /* 小清新主色调 - 海岛蓝/薄荷绿 */
+  --color-primary: #00b4b6;
+  --color-primary-light-1: #1bc6c8;
+  --color-primary-light-3: #4dd5d7;
+  --color-primary-light-5: #80e4e5;
+  --color-primary-light-7: #b3f3f4;
+  --color-primary-light-9: #e6fcfc;
+  --color-primary-dark-2: #009091;
+
+  --color-success: #67c23a;
+  --color-warning: #e6a23c;
+  --color-danger: #f56c6c;
+  --color-info: #909399;
+
+  --color-text-primary: #303133;
+  --color-text-secondary: #606266;
+  --color-text-placeholder: #a8abb2;
+
+  --color-bg-primary: #ffffff;
+  --color-bg-secondary: #f5f7fa;
+
+  --border-radius: 12px;
+  --shadow-sm: 0 2px 12px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.08);
+
+  --font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+
+  /* 覆盖 Element Plus 全局变量 */
+  --el-color-primary: var(--color-primary);
+  --el-color-primary-light-3: var(--color-primary-light-3);
+  --el-color-primary-light-5: var(--color-primary-light-5);
+  --el-color-primary-light-7: var(--color-primary-light-7);
+  --el-color-primary-light-9: var(--color-primary-light-9);
+  --el-color-primary-dark-2: var(--color-primary-dark-2);
+  --el-border-radius-base: 8px;
+  --el-border-radius-small: 6px;
+  --el-border-radius-round: 20px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-family);
+  color: var(--color-text-primary);
+  background-color: var(--color-bg-secondary);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 管理端通用卡片 */
+.admin-card {
+  background: var(--color-bg-primary);
+  border-radius: var(--border-radius);
+  padding: 24px;
+  box-shadow: var(--shadow-sm);
+  border: none;
+}
+
+/* 页面标题 */
+.page-title {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 24px;
+  color: var(--color-text-primary);
+}
+
+/* 搜索栏区域 */
+.search-bar {
+  background: var(--color-bg-primary);
+  padding: 20px 24px;
+  border-radius: var(--border-radius);
+  margin-bottom: 20px;
+  box-shadow: var(--shadow-sm);
+}
+
+/* 表格区域 */
+.table-card {
+  background: var(--color-bg-primary);
+  border-radius: var(--border-radius);
+  padding: 24px;
+  box-shadow: var(--shadow-sm);
+}
+
+/* 覆盖 Element Plus 表格样式使其更清新 */
+.el-table {
+  --el-table-border-color: #f0f0f0;
+  --el-table-header-bg-color: #f8fafc;
+  --el-table-header-text-color: #64748b;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.el-table th.el-table__cell {
+  font-weight: 600;
+}
+
